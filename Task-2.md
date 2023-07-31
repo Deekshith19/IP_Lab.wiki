@@ -161,6 +161,9 @@ b.For getting the geolocation, go to statistic->endpoints->ipv4->maps>browser.
 ![WhatsApp Image 2023-07-31 at 23 29 35](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/daa878d1-70a0-4685-87ad-d0226bd4541a)
 
 c.Analyze->Enabled Protocols
+Then in search bar type wireless
 
 
-![Screenshot from 2023-07-31 23-35-45](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/506879e2-d79f-4e26-bcbf-09b08bd0b302)
+![Screenshot from 2023-07-31 23-38-06](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/e57ed955-6664-49dc-8a11-b1d80bd7907f)
+
+
