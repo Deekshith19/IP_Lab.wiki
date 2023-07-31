@@ -48,7 +48,11 @@ This command gives the general incoming traffic with domain names.
 
 ![Screenshot from 2023-07-31 21-34-58](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/f510a46d-9813-46c8-a682-4a7d5b9ff214)
 
-b.
+b. sudo tcpdump -i eth0  
+ This command the displays all the network traffic in eth0 interface.
+
+![Screenshot from 2023-07-31 21-39-32](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/5861683a-558b-488e-aae6-2967884d2c90)
+
 
 # 7.Wire Shark
 
