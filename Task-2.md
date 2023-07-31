@@ -127,6 +127,40 @@ a. Search http in search bar, select any of the options.
 
 b.
 
-3.
+## 3.
+sip is the voice protocol. 
+Search sip in search bar. select any option.
+At top bar telephony->voip calls
+select the available option , right click-> select related rtp streams.
+Then untick the limit ti display filter.
+Then select both the streams and play .
+
+![Screenshot from 2023-07-31 22-44-22](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/ebe481ea-f4aa-4264-bbda-f405b51bf943)
+
+a. Sensitive info:
+Passwd= Limbo
+
+b.
+![Screenshot from 2023-07-31 22-50-17](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/fec354e6-56a7-49cb-82f1-88b1ce5b9083)
 
 
+4.
+![Screenshot from 2023-07-31 22-53-58](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/7bdc51ef-2bad-4834-9651-c99d386e1aac)
+
+![Screenshot from 2023-07-31 23-02-49](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/9e901076-15a4-4984-8a04-9d8d35b8c0ec)
+
+a. search eapol in search bar.
+Then wireless ->wlan traffic
+Then right click the option->find->selected.
+ go back and below 4 layers -> authentication 
+
+![Screenshot from 2023-07-31 23-22-33](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/6d35f9fe-1470-417d-89ac-d02aa6cd80c7)
+
+b.For getting the geolocation, go to statistic->endpoints->ipv4->maps>browser.
+
+![WhatsApp Image 2023-07-31 at 23 29 35](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/daa878d1-70a0-4685-87ad-d0226bd4541a)
+
+c.Analyze->Enabled Protocols
+
+
+![Screenshot from 2023-07-31 23-35-45](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/506879e2-d79f-4e26-bcbf-09b08bd0b302)
