@@ -1,7 +1,46 @@
 # 1.Ping
 It is used to check the reachability of a host by sending the icmp request.
 
-![Screenshot (28)](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/a5caff98-7561-4ede-b2c0-37e1dfb24a02)
+a.
+
+Approximate round trip times in milli-seconds:
+    Minimum = 70ms, Maximum = 418ms, Average = 245ms
+![Screenshot 2023-07-31 210452](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/04c0eb05-e301-4e71-a99b-b9334b3da86c)
+
+b. For the verification of consistency.
+
+![Screenshot (36)](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/5c85c01a-e972-462e-a7d9-d7498376529f)
+
+c.
+Pinging localhost (127.0.0.1) checks basic network connectivity and confirms the TCP/IP stack's functionality on your computer.
+
+![image](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/b19d3df7-847e-4050-be86-898416d90805)
+
+2.
+Tracert provides the path, latency, and network hops data takes from your computer to a destination, aiding in network troubleshooting and identifying connectivity issues.
+
+a.
+![Screenshot (38)](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/b199ae03-9460-423d-a04b-f334212e71cd)
+
+b.
+
+![Screenshot (39)](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/b5346e48-c0d2-408f-9ed2-342e045d4226)
+
+  1. My machine is 12 hops away from google.com
+  2.There is difference in no. of hops (11) in the new command and difference in the ipv6 adresses.
+![Screenshot (40)](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/0b311a01-2ec5-47e8-aa65-5153225e9911)
+
+3.
+a.
+![Screenshot (41)](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/074873fa-9fde-41fb-bbdd-5f132a0908f3)
+
+b.netstat -e -s
+
+This command will show the Ethernet statistics, including the number of bytes and packets sent and received on each network interface, as well as per-protocol statistics, such as TCP, UDP, ICMP, and others.
+![Screenshot (42)](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/982107fa-f8b5-4d9a-aafa-c2f37f2b55bf)
+
+
+
 
 4.
 a. Nslookup is used to get DNS info such as domain names, ip adress,etc.
