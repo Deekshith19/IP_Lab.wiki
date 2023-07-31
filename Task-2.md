@@ -14,9 +14,9 @@ b. For the verification of consistency.
 c.
 Pinging localhost (127.0.0.1) checks basic network connectivity and confirms the TCP/IP stack's functionality on your computer.
 
-![image](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/b19d3df7-847e-4050-be86-898416d90805)
+![image](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/b19d3df7-847e-4050-be86-898416d90805# )
 
-2.
+# 2. Tracert
 Tracert provides the path, latency, and network hops data takes from your computer to a destination, aiding in network troubleshooting and identifying connectivity issues.
 
 a.
@@ -30,7 +30,7 @@ b.
   2.There is difference in no. of hops (11) in the new command and difference in the ipv6 adresses.
 ![Screenshot (40)](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/0b311a01-2ec5-47e8-aa65-5153225e9911)
 
-3.
+# 3.Netstat
 a.
 ![Screenshot (41)](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/074873fa-9fde-41fb-bbdd-5f132a0908f3)
 
@@ -42,7 +42,7 @@ This command will show the Ethernet statistics, including the number of bytes an
 
 
 
-4.
+# 4.Nslookum
 a. Nslookup is used to get DNS info such as domain names, ip adress,etc.
 
 ![Screenshot (28)](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/8cd08008-789f-402c-b64a-0405a67b3206)
