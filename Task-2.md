@@ -41,6 +41,15 @@ arp -s dup_ipadress dup_macadress
 
 # 6. TCP Dump
 
+tcpdump is used to analyze network traffic.
+
+a. sudo tcpdump -i any -n port 53
+This command gives the general incoming traffic with domain names.
+
+![Screenshot from 2023-07-31 21-34-58](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/f510a46d-9813-46c8-a682-4a7d5b9ff214)
+
+b.
+
 # 7.Wire Shark
 
 ## 1.
