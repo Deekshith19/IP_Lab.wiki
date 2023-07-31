@@ -1,3 +1,9 @@
+# 1.Ping
+It is used to check the reachability of a host by sending the icmp request.
+
+
+
+
 # 7.Wire Shark
 
 ## 1.
@@ -24,8 +30,13 @@ c. Data length = 8 bytes
 
 ## 2.
 a. Search http in search bar, select any of the options.
- Then go to file->export objects->
+ Then go to file->export object->http->preview
 
  File name=1   File type=jpg
+
+![Screenshot from 2023-07-31 19-18-38](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/9c965598-a1f2-475c-8bc8-fc2dc50338c3)
+
+b.
+
 
 
