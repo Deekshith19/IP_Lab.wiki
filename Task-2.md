@@ -33,6 +33,13 @@ Then arp -d dup_ipadress, to delete the the newly created arp entry
 ![ar4](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/6875e36a-b926-4851-a284-3e118a93f273)
 ![Screenshot 2023-07-31 210452](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/16c68670-e7ce-4c2a-93d4-300d6397824d)
 
+d. 
+arp -s dup_ipadress dup_macadress
+ 
+![Screenshot 2023-07-31 210452](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/cc480b38-3ab5-455d-af5c-e14264ff340c)
+
+
+# 6. TCP Dump
 
 # 7.Wire Shark
 
