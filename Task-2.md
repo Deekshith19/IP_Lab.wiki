@@ -164,6 +164,7 @@ c.Analyze->Enabled Protocols
 Then in search bar type wireless
 
 
-![Screenshot from 2023-07-31 23-38-06](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/e57ed955-6664-49dc-8a11-b1d80bd7907f)
 
+
+![Screenshot from 2023-08-04 20-13-08](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/7cd671ef-1293-4535-ba63-f540bfb61c67)
 
