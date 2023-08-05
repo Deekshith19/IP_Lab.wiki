@@ -25,3 +25,12 @@
 ![Screenshot from 2023-08-04 22-24-18](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/39e30bf6-384f-48ce-a7e4-a23a8cf444b7)
 
 7. No
+
+8. No
+
+![Screenshot from 2023-08-05 21-28-18](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/388ee680-b648-4cea-87d7-53880a3da5a5)
+
+9. Yes , the server explicitly shows the content to wireshark when inspected the http 200 OK status code.
+
+
+![Screenshot from 2023-08-05 21-36-23](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/6e58563a-7306-46f5-bbd8-208a510d9dac)
