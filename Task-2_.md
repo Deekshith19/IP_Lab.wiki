@@ -42,3 +42,20 @@
      The server did not explicitly shown any content because nothing is modified to show.
 
 ![Screenshot from 2023-08-05 21-51-22](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/7ede48fe-7ecf-4561-8fe2-30afb5d16b7e)
+
+12. Two http get requests were sent.
+ The packet with number 315 contains the GET message for the Bill of Rights.
+![Screenshot from 2023-08-05 22-05-43](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/66038bc9-08e0-4ea2-98a9-9c8bcebe5345)
+
+13. The packet 315 contains the status code 200 OK.
+
+14. Status code= 200
+   Response Phrase=400
+
+15. 2 TCP segments were needed to carry the single HTTP response and
+the text of the Bill of Rights.
+
+![Screenshot from 2023-08-05 22-35-50](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/80db8caa-52f2-4d7f-a08a-7143d3199984)
+
+16.
+
