@@ -34,3 +34,11 @@
 
 
 ![Screenshot from 2023-08-05 21-36-23](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/6e58563a-7306-46f5-bbd8-208a510d9dac)
+
+10.
+![Screenshot from 2023-08-05 21-51-22](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/65e94c9c-f90b-435a-9dae-af36955e64be)
+
+11. Status code=304
+     The server did not explicitly shown any content because nothing is modified to show.
+
+![Screenshot from 2023-08-05 21-51-22](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/7ede48fe-7ecf-4561-8fe2-30afb5d16b7e)
