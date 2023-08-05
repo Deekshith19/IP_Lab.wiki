@@ -57,5 +57,11 @@ the text of the Bill of Rights.
 
 ![Screenshot from 2023-08-05 22-35-50](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/80db8caa-52f2-4d7f-a08a-7143d3199984)
 
-16.
+16. Status code = 401
+    Response Phrase= Unauthorized
+![Screenshot from 2023-08-05 22-53-29](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/62bc609f-584a-4576-b73d-3586354a2c74)
+
+17. An authorization field is included in the http get request
+
+![Screenshot from 2023-08-05 22-51-12](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/8e98d792-8021-4d11-b457-3a4fbd1e07cd)
 
