@@ -54,3 +54,14 @@ Here len=0 represents first and last packet transmission of packet and we need t
 Now time2-time1= 5.429353=t      Ack last -ack1=164090=a
 Throughput=a/t=30222.938165bytes/sec
 
+# 2.
+
+j.  Source port, Dest.port, Length, Checksum
+
+![Screenshot from 2023-08-14 15-22-09](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/c5a7f4cd-e938-4369-867a-c10177466d44)
+
+k. Length is 58 to 59 bytes
+
+![Screenshot from 2023-08-14 15-24-33](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/0f469fd2-f548-437f-9774-23b304639c7b)
+
+l.
