@@ -65,3 +65,20 @@ k. Length is 58 to 59 bytes
 ![Screenshot from 2023-08-14 15-24-33](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/0f469fd2-f548-437f-9774-23b304639c7b)
 
 l.
+![Screenshot from 2023-08-14 23-06-02](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/cc3f8ab8-c19b-4b30-bb2c-64a90ade6f7f)
+
+m.
+![Screenshot from 2023-08-14 23-14-11](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/41290014-97d6-4e9a-b263-1938fd1965f1)
+
+n.
+Source port:4334
+Dest port:161
+![Screenshot from 2023-08-14 23-24-24](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/00aed94d-aec7-4214-be53-f23f5b573dd1)
+
+
+Source port:161
+Dest port:4334
+![Screenshot from 2023-08-14 23-24-29](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/e3dbfa63-f96e-4cb1-b187-0648b1d4557c)
+
+The source port of the UDP packet sent by the host is the same as the destination port of the reply packet, and
+the destination port of the UDP packet sent by the host is the same as the source port of the reply packet
