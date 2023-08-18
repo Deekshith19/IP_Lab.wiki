@@ -41,6 +41,24 @@ g. 192.168.1.1
 
 h.
 
+![Screenshot from 2023-08-18 22-28-21](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/f3714374-b189-47cf-b43c-7713e05590bd)
 
+
+Dhcp message type = offer
+![Screenshot from 2023-08-18 22-33-38](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/8a6b87ba-01cb-4375-8ee6-b73c0739fea8)
+
+i. There is no relay agent because the relay agent ip adress is 0.0.0.0
+
+![image](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/ec5e570c-af88-4a86-a1ca-0ae35d757291)
+
+j. The subnet mask line tells the client which subnet mask to use. The router line indicates where the client should send messages by default.
+
+k.
+The client accepts the IP address given in the oﬀer message within the request message. After being oﬀered the IP address 192.168.1.101 in the oﬀer message, my client sent back a message further requesting that speciﬁc IP address
+![image](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/e7b423cf-b44d-47ac-8c87-a595e6a13ce9)
+
+l.
+The purpose of lease time is to tell the client how long they can use the speciﬁc IP address assigned by the server before they will have to be assigned a new one."!The lease time in my experiment is 1 day
+![image](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/a065a94d-7fbd-427a-a4d8-c3699a7a927d)
 
 
