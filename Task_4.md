@@ -62,3 +62,14 @@ The purpose of lease time is to tell the client how long they can use the speciÔ
 ![image](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/a065a94d-7fbd-427a-a4d8-c3699a7a927d)
 
 
+m.
+The purpose of the release message is to release the IP address back to the server."!There is no veriÔ¨Åcation that the release message has been received by the server."!If the message is lost, the client releases the IP address, but the server will not reassign that address until the clients lease on the address expires
+
+n.
+Yes, ARP packets are sent as broadcast message during DHCP packet exchange period.
+![image](https://github.com/Deekshith19/Network_Trouble_Shooting_Commands/assets/56424454/7cdbe3a1-f827-4950-a1e6-2936dc4012e2)
+
+The ARP retrieves the receiver's physical address in a network to facilitate accurate data packet delivery.
+
+
+
