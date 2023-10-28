@@ -421,3 +421,5 @@ while True:
         message = rsa.encrypt(message.encode(), public_key)
         client_socket.send(message)
 ```
+![image](https://github.com/Deekshith19/IP_Lab/assets/56424454/fef5072d-edc3-4ed8-a803-7842230ef3f7)
+![image](https://github.com/Deekshith19/IP_Lab/assets/56424454/7a17158b-2c3a-4dc9-b91a-ad163141a6be)
