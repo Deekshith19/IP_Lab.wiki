@@ -97,7 +97,7 @@ WPA2 Personal @ WPA2 Enterprise
 
 
 
-# Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
+# 3. Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
 
 
 [Wigle.csv](https://github.com/Deekshith19/IP_Lab/files/13380293/Wigle.csv)
