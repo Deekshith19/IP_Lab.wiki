@@ -80,9 +80,19 @@ Request Identity
 
 Response Identity
 
+![image](https://github.com/Deekshith19/IP_Lab/assets/56424454/9692108b-84cb-48de-aa3b-cb3ddbf24cab)
+
+
+4-way Handshake
+
 ![image](https://github.com/Deekshith19/IP_Lab/assets/56424454/ce96a021-13c6-4f45-a4ab-2a7600bcb6d7)
 
 
+# Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
+
+
+
+![image](https://github.com/Deekshith19/IP_Lab/assets/56424454/29ee31fe-d726-458a-91eb-760c6c779c15)
 
 
 
