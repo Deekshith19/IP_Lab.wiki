@@ -88,9 +88,19 @@ Response Identity
 ![image](https://github.com/Deekshith19/IP_Lab/assets/56424454/ce96a021-13c6-4f45-a4ab-2a7600bcb6d7)
 
 
+
+WPA2 Personal @ WPA2 Enterprise
+
+![image](https://github.com/Deekshith19/IP_Lab/assets/56424454/dfe56aad-07a2-46e4-a5e1-e6025fef616a)
+
+
+
+
+
 # Perform wardriving using Wigile (Mobile application) and record your observations on various technical and sensitive details related to Wi-Fi which are available public.
 
 
+[Wigle.csv](https://github.com/Deekshith19/IP_Lab/files/13380293/Wigle.csv)
 
 ![image](https://github.com/Deekshith19/IP_Lab/assets/56424454/29ee31fe-d726-458a-91eb-760c6c779c15)
 
